@@ -1,0 +1,223 @@
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+           0.9V	    VDD
+Using Power View: worst_case.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: array_multiplier
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=2617.4)
+*** Calculating scaling factor for max_timing_library libraries using the default operating condition of each library.
+Total number of fetched objects 267
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 269,  99.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2629.01 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2629.01 CPU=0:00:00.1 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2637.0M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2637.0M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2252.12)
+Glitch Analysis: View worst_case -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View worst_case -- Total Number of Nets Analyzed = 267. 
+Total number of fetched objects 267
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 269,  0.4 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2294.88 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2294.88 CPU=0:00:00.0 REAL=0:00:00.0)
+Load RC corner of view worst_case
+
+Begin Power Analysis
+
+             0V	    VSS
+           0.9V	    VDD
+
+Begin Processing Timing Library for Power Calculation
+
+Begin Processing Timing Library for Power Calculation
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2016.05MB/3820.19MB/2148.96MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+core_clk(100MHz) CK: assigning clock core_clk to net clk
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2016.05MB/3820.19MB/2148.96MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2016.05MB/3820.19MB/2148.96MB)
+
+Begin Processing Signal Activity
+
+
+Starting Levelizing
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 10%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 20%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 30%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 40%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 50%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 60%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 70%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 80%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 90%
+
+Finished Levelizing
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+
+Starting Activity Propagation
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+** INFO:  (VOLTUS_POWR-1356): No default input activity has been set. Defaulting to 0.2.
+Use 'set_default_switching_activity -input_activity' command to change the default activity value.
+
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 10%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 20%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 30%
+
+Finished Activity Propagation
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2016.05MB/3820.19MB/2148.96MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 0
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+
+
+
+Starting Calculating power
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+ ... Calculating switching power
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 10%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 20%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 30%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 40%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 60%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 70%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 80%
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT): 90%
+
+Finished Calculating power
+2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2017.79MB/3828.20MB/2148.96MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2017.79MB/3828.20MB/2148.96MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2017.79MB/3828.20MB/2148.96MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2017.79MB/3828.20MB/2148.96MB)
+Begin Static Power Report Generation
+*----------------------------------------------------------------------------------------
+*	Innovus 21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Oct-24 00:43:22 (2026-Oct-23 19:13:22 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: array_multiplier
+*
+*	Liberty Libraries used:
+*	        worst_case: ../foundary/slow_vdd1v0_basicCells.lib
+*
+*	Parasitic Files used:
+*
+*       Power View : worst_case
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs
+*
+*       report_power
+*
+-----------------------------------------------------------------------------------------
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.01426563 	   75.6873%
+Total Switching Power:       0.00457031 	   24.2481%
+Total Leakage Power:         0.00001217 	    0.0646%
+Total Power:                 0.01884811
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                      0.006708    0.001098   3.268e-06     0.00781       41.43
+Macro                                  0           0           0           0           0
+IO                                     0           0           0           0           0
+Combinational                   0.007558    0.003472   8.902e-06     0.01104       58.57
+Clock (Combinational)                  0           0           0           0           0
+Clock (Sequential)                     0           0           0           0           0
+-----------------------------------------------------------------------------------------
+Total                            0.01427     0.00457   1.217e-05     0.01885         100
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9    0.01427     0.00457   1.217e-05     0.01885         100
+ 
+ 
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*              Highest Average Power:              x_reg_reg[1] (DFFHQX1):        0.0002751
+*              Highest Leakage Power:              y_reg_reg[1] (DFFHQX1):        1.205e-07
+*                Total Cap:      3.48992e-13 F
+*                Total instances in design:   209
+*                Total instances in design with no power:     0
+*                Total instances in design with no activty:     0
+
+*                Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+ 
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2017.79MB/3828.20MB/2148.96MB)
+
